@@ -1,0 +1,743 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Certificação de clubes FAP: lista provisória até 31.12.2027, esclarecimentos até 16.12.2026 e lista definitiva a 18.12.2026. Manual, prazos, benefícios e FAQ.">
+  <title>Certificação de Clubes | Lista 2027 · FAP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --green:#0b5d3b;
+      --green-2:#0f7a4a;
+      --red:#a71930;
+      --gold:#d7a532;
+      --ink:#142019;
+      --muted:#5d6b63;
+      --line:#dfe7e2;
+      --paper:#ffffff;
+      --soft:#f5f8f6;
+      --soft-2:#edf4ef;
+      --shadow:0 18px 50px rgba(16,40,26,.10);
+      --radius:20px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+      color:var(--ink);
+      background:#fff;
+      line-height:1.6;
+    }
+    a{color:inherit}
+    img{max-width:100%;display:block}
+    .container{width:min(1180px,calc(100% - 36px));margin:auto}
+    .topbar{
+      background:#0d2117;
+      color:#dfe8e2;
+      font-size:.84rem;
+      padding:8px 0;
+    }
+    .topbar .container{display:flex;justify-content:space-between;gap:16px;align-items:center}
+    .topbar a{text-decoration:none;font-weight:600}
+    header{
+      position:sticky;top:0;z-index:40;
+      background:rgba(255,255,255,.94);
+      backdrop-filter:blur(12px);
+      border-bottom:1px solid rgba(220,229,223,.88);
+    }
+    .nav{height:84px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+    .brand{display:flex;align-items:center;gap:14px;text-decoration:none;min-width:250px}
+    .brand img{width:190px;height:auto}
+    .navlinks{display:flex;align-items:center;gap:22px;font-size:.93rem;font-weight:700}
+    .navlinks a{text-decoration:none;color:#24332a}
+    .navlinks a:hover{color:var(--green)}
+    .nav-cta{
+      padding:11px 16px;border-radius:999px;background:var(--green);color:#fff!important;
+      box-shadow:0 7px 20px rgba(11,93,59,.18)
+    }
+    .menu-btn{display:none;background:none;border:0;font-size:1.4rem;cursor:pointer}
+    .hero{
+      position:relative;overflow:hidden;
+      background:
+        radial-gradient(circle at 85% 5%, rgba(215,165,50,.24), transparent 31%),
+        radial-gradient(circle at 8% 100%, rgba(167,25,48,.14), transparent 30%),
+        linear-gradient(135deg,#f8fbf9 0%,#eef6f1 100%);
+      padding:82px 0 70px;
+      border-bottom:1px solid var(--line);
+    }
+    .hero:after{
+      content:"";position:absolute;right:-120px;top:50px;width:360px;height:360px;border-radius:50%;
+      border:60px solid rgba(11,93,59,.035);
+    }
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+    .eyebrow{display:inline-flex;gap:8px;align-items:center;font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:.78rem;color:var(--green)}
+    h1,h2,h3{font-family:Montserrat,Inter,sans-serif;line-height:1.12}
+    h1{font-size:clamp(2.55rem,5vw,4.8rem);margin:14px 0 20px;max-width:850px;letter-spacing:-.035em}
+    .hero p{font-size:1.1rem;color:var(--muted);max-width:720px;margin:0 0 28px}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-weight:800;border-radius:12px;padding:14px 20px;border:1px solid transparent;cursor:pointer}
+    .btn-primary{background:var(--green);color:#fff;box-shadow:0 10px 25px rgba(11,93,59,.18)}
+    .btn-secondary{background:#fff;border-color:#cfdcd3;color:var(--ink)}
+    .hero-card{
+      background:#fff;border:1px solid var(--line);border-radius:26px;padding:28px;box-shadow:var(--shadow);position:relative;z-index:1
+    }
+    .status-badge{display:inline-flex;align-items:center;gap:8px;background:#e8f5ed;color:#0a6a3e;font-weight:800;border-radius:999px;padding:7px 11px;font-size:.78rem}
+    .status-dot{width:8px;height:8px;border-radius:50%;background:#16a05e;box-shadow:0 0 0 5px rgba(22,160,94,.12)}
+    .deadline-number{font-family:Montserrat;font-size:3rem;font-weight:800;margin:16px 0 0;color:var(--red)}
+    .deadline-label{color:var(--muted);font-weight:600}
+    .mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+    .mini{background:var(--soft);padding:14px;border-radius:14px}
+    .mini strong{display:block;font-size:1.05rem}
+    .mini span{font-size:.8rem;color:var(--muted)}
+    section{padding:86px 0}
+    .section-soft{background:var(--soft)}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:34px}
+    .section-head h2{font-size:clamp(2rem,3.8vw,3.1rem);margin:6px 0 0;letter-spacing:-.03em}
+    .section-head p{max-width:600px;color:var(--muted);margin:0}
+    .timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .timeline-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;position:relative;overflow:hidden}
+    .timeline-card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--green)}
+    .timeline-card.important:before{background:var(--red)}
+    .timeline-card .date{font-family:Montserrat;font-size:1.45rem;font-weight:800;margin-bottom:7px}
+    .timeline-card .kicker{font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;font-weight:800;color:var(--muted)}
+    .benefit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .benefit{border-radius:22px;padding:28px;border:1px solid var(--line);background:#fff;position:relative;overflow:hidden}
+    .benefit.level3{background:linear-gradient(160deg,#0a5b39,#0f7647);color:white;border:none}
+    .benefit .level{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;font-weight:800;opacity:.8}
+    .benefit .percent{font-family:Montserrat;font-size:3.2rem;font-weight:800;line-height:1;margin:16px 0 12px}
+    .benefit h3{margin:0 0 10px;font-size:1.25rem}
+    .benefit p{margin:0;color:inherit;opacity:.82}
+    .note{margin-top:20px;border:1px solid #eadcb5;background:#fff9e9;border-radius:16px;padding:18px 20px;color:#66521a}
+    .score-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:26px;align-items:start}
+    .section-list{display:grid;gap:12px}
+    details.manual{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+    details.manual summary{cursor:pointer;list-style:none;padding:20px 22px;display:flex;align-items:center;justify-content:space-between;gap:15px;font-weight:800}
+    details.manual summary::-webkit-details-marker{display:none}
+    details.manual summary .meta{display:flex;align-items:center;gap:13px}
+    .points{background:var(--soft-2);color:var(--green);font-size:.78rem;padding:6px 9px;border-radius:999px;white-space:nowrap}
+    details.manual .content{padding:0 22px 22px;border-top:1px solid var(--line);color:#334039}
+    details.manual .content p{color:var(--muted)}
+    details.manual li{margin:8px 0}
+    .classification{position:sticky;top:110px;background:#12251a;color:#fff;border-radius:22px;padding:26px}
+    .classification h3{margin-top:0}
+    .class-row{display:flex;justify-content:space-between;gap:10px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.13)}
+    .class-row:last-child{border-bottom:none}
+    .class-row strong{color:#f0c85a}
+    .small-note{font-size:.86rem;opacity:.74;margin-top:18px}
+    .factor-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:28px}
+    .factor{border-radius:18px;padding:24px;border:1px solid var(--line);background:#fff}
+    .factor.good{border-top:5px solid var(--green)}
+    .factor.bad{border-top:5px solid var(--red)}
+    .factor h3{margin-top:0}
+    .factor li{margin:9px 0;color:#39463e}
+    .clubs-tools{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+    .input,.select{border:1px solid #cfdad3;background:#fff;border-radius:12px;padding:13px 14px;font:inherit;color:var(--ink)}
+    .input{flex:1;min-width:240px}
+    .select{min-width:180px}
+    .stats{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 18px}
+    .stat-chip{font-size:.84rem;font-weight:700;background:#edf4ef;border:1px solid #d9e7dd;padding:7px 10px;border-radius:999px}
+    .table-wrap{overflow:auto;border:1px solid var(--line);border-radius:18px;background:#fff;box-shadow:0 8px 28px rgba(22,48,31,.05)}
+    table{width:100%;border-collapse:collapse;min-width:760px}
+    th,td{padding:15px 17px;text-align:left;border-bottom:1px solid #e7ece9}
+    th{background:#f3f7f4;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:#4d5e54;position:sticky;top:0}
+    tbody tr:hover{background:#f9fbfa}
+    .badge{display:inline-flex;align-items:center;border-radius:999px;padding:5px 9px;font-size:.77rem;font-weight:800}
+    .n3{background:#dff3e7;color:#09623a}
+    .n2{background:#fff1c9;color:#755500}
+    .n1{background:#f7e1e4;color:#8a1c2f}
+    .none{background:#eef1ef;color:#68756d}
+    .faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    details.faq{background:#fff;border:1px solid var(--line);border-radius:16px;padding:0 18px}
+    details.faq summary{cursor:pointer;font-weight:800;padding:18px 0;list-style:none}
+    details.faq summary::-webkit-details-marker{display:none}
+    details.faq p{color:var(--muted);margin:0 0 18px}
+    footer{background:#0e2117;color:#e2ebe5;padding:42px 0}
+    footer .container{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}
+    footer img{width:185px;background:#fff;border-radius:8px;padding:6px}
+    footer a{color:#fff}
+    .footer-copy{font-size:.88rem;color:#b9c8bf;max-width:680px}
+    .to-top{position:fixed;right:20px;bottom:20px;width:44px;height:44px;border-radius:50%;border:0;background:#12251a;color:#fff;font-size:1.2rem;cursor:pointer;opacity:0;pointer-events:none;transition:.2s}
+    .to-top.show{opacity:1;pointer-events:auto}
+    @media(max-width:900px){
+      .navlinks{display:none;position:absolute;top:84px;left:0;right:0;background:#fff;padding:22px 24px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}
+      .navlinks.open{display:flex}
+      .menu-btn{display:block}
+      .brand img{width:160px}
+      .hero-grid,.score-grid{grid-template-columns:1fr}
+      .classification{position:static}
+      .timeline,.benefit-grid{grid-template-columns:1fr}
+      .factor-grid,.faq-grid{grid-template-columns:1fr}
+      .hero{padding-top:54px}
+    }
+    @media(max-width:600px){
+      .container{width:min(100% - 24px,1180px)}
+      .topbar .container{flex-direction:column;align-items:flex-start;gap:2px}
+      .nav{height:76px}
+      .navlinks{top:76px}
+      .brand{min-width:auto}
+      .brand img{width:142px}
+      h1{font-size:2.45rem}
+      section{padding:64px 0}
+      .section-head{align-items:flex-start;flex-direction:column}
+      .mini-grid{grid-template-columns:1fr}
+      footer .container{grid-template-columns:1fr}
+    }
+    @media print{
+      header,.topbar,.actions,.clubs-tools,.to-top{display:none!important}
+      body{font-size:11pt}
+      section{padding:24px 0}
+      .hero{padding:26px 0}
+      details{break-inside:avoid}
+    }
+
+    /* Lista provisória 2027 — área prioritária */
+    html{scroll-padding-top:105px}
+    .nav{gap:16px}
+    .brand{min-width:215px}
+    .brand img{width:205px}
+    .navlinks{gap:15px;font-size:.81rem}
+    .nav-cta{padding:10px 13px}
+    .provisional{background:linear-gradient(125deg,#0d241a 0%,#10442e 62%,#156a46 100%);color:#fff;position:relative;overflow:hidden;padding:70px 0 84px}
+    .provisional:before{content:"";position:absolute;right:-110px;top:-180px;width:510px;height:510px;border-radius:50%;border:94px solid rgba(255,255,255,.025);pointer-events:none}
+    .provisional .eyebrow{color:#c3e6ce}
+    .provisional .section-head h2{color:#fff;max-width:760px}
+    .provisional .section-head p{color:#d5e6db;max-width:570px}
+    .provisional-status{display:inline-flex;align-items:center;gap:8px;font-size:.81rem;font-weight:800;letter-spacing:.04em;border-radius:999px;padding:8px 13px;background:#fff2dc;color:#7a4607;max-width:max-content}
+    .provisional-status:before{content:"";background:#de8717;width:8px;height:8px;border-radius:50%}
+    .provisional-status.final{background:#e5f5e9;color:#125b31}
+    .provisional-status.final:before{background:#168a49}
+    .provisional-title-row{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+    .provisional .section-head{margin-bottom:26px}
+    .provisional-stat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin:0 0 22px}
+    .provisional-stat{border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);border-radius:16px;padding:15px 20px;backdrop-filter:blur(4px)}
+    .provisional-stat strong{font-family:Montserrat,Inter,sans-serif;display:block;font-size:1.55rem;letter-spacing:-.03em;line-height:1.3}
+    .provisional-stat span{font-size:.84rem;color:#d9e8dd}
+    .clarification{background:#fff;border-radius:22px;border-left:7px solid #b92736;color:#17231b;padding:25px 26px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:20px;box-shadow:0 18px 45px rgba(0,0,0,.12);margin:0 0 24px}
+    .clarification-label{font-size:.8rem;text-transform:uppercase;letter-spacing:.07em;color:#9b1d30;font-weight:800}
+    .clarification h3{margin:6px 0 9px;font-size:clamp(1.14rem,2.1vw,1.42rem)}
+    .clarification p{margin:0;color:#415047;font-size:.97rem}
+    .clarification p+p{margin-top:7px}
+    .clarification a:not(.btn){color:#075b3a;font-weight:800;text-decoration:underline;text-underline-offset:2px}
+    .clarification .btn{white-space:nowrap;box-shadow:none}
+    .clarification .definitive-line{font-weight:750;color:#1c3e2b}
+    .provisional-board{border-radius:22px;background:#fff;padding:22px;color:var(--ink);box-shadow:0 20px 55px rgba(0,0,0,.13)}
+    .provisional-board-head{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-bottom:16px;flex-wrap:wrap}
+    .provisional-board h3{margin:0;font-size:1.28rem}
+    .provisional-board .small-text{font-size:.84rem;color:var(--muted);margin:6px 0 0}
+    .provisional-board .clubs-tools{margin-bottom:16px}
+    .provisional-board .table-wrap{box-shadow:none;max-height:610px;overflow:auto}
+    .provisional-board tbody td:first-child{width:62%}
+    .provisional-board th{position:sticky;top:0;z-index:2}
+    .provisional .download-link{border:1px solid #cbd9ce;padding:10px 16px;border-radius:12px;text-decoration:none;background:#f6faf7;color:#125c39;font-weight:750;font-size:.87rem}
+    .provisional .download-link:hover{background:#e6f3eb}
+    .provisional-board .count-info{margin:13px 0 0;color:#56685e;font-size:.83rem}
+    .provisional .source-note{margin-top:14px;color:#d6e5dc;font-size:.82rem}
+    .provisional .source-note strong{color:#fff}
+    .historical-label{display:inline-block;background:#eaf1ed;border:1px solid #d6e3da;border-radius:999px;padding:5px 12px;color:#425d4a;font-size:.82rem;font-weight:700;margin-bottom:12px}
+    .provisional + section{border-top:none}
+    @media(max-width:1050px){.navlinks{gap:11px;font-size:.75rem}.brand{min-width:188px}.brand img{width:184px}}
+    @media(max-width:900px){.navlinks{top:84px;font-size:.95rem;gap:18px}.clarification{grid-template-columns:1fr}.clarification .btn{justify-self:start}}
+    @media(max-width:600px){.navlinks{top:76px}.provisional{padding:56px 0 64px}.provisional-stat-grid{gap:9px}.provisional-stat{padding:12px 10px}.provisional-stat strong{font-size:1.28rem}.provisional-stat span{font-size:.73rem}.clarification{padding:20px}.provisional-board{padding:16px 12px}.provisional-board .table-wrap{border-radius:11px}.provisional-board th,.provisional-board td{padding:12px 11px}.provisional-board table{min-width:590px}}
+    @media print{.provisional .clubs-tools,.provisional .download-link,.provisional .btn{display:none!important}.provisional{background:#fff!important;color:#111!important}.provisional .section-head h2,.provisional .eyebrow,.provisional .section-head p,.provisional .source-note{color:#111!important}.provisional-board .table-wrap{max-height:none;overflow:visible}.provisional-board{box-shadow:none}}
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container">
+      <span>FAP · Lista provisória 2027 · Esclarecimentos até 16.12.2026</span>
+      <a href="https://portal.fpa.pt/" target="_blank" rel="noopener">portal.fpa.pt ↗</a>
+    </div>
+  </div>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#inicio" aria-label="Início">
+        <img src="assets/fap-logo.png" alt="Federação de Andebol de Portugal">
+      </a>
+      <nav class="navlinks" id="navlinks">
+        <a href="#lista2027">Lista 2027</a>
+        <a href="#prazos">Prazos</a>
+        <a href="#beneficios">Benefícios</a>
+        <a href="#manual">Manual</a>
+        <a href="#clubes">Histórico 2026</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-cta" href="mailto:pedro.sequeira@fpa.pt?subject=Esclarecimento%20-%20Certifica%C3%A7%C3%A3o%20de%20Clubes%202027">Esclarecimentos</a>
+      </nav>
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Época 2026/2027 · Entidades Formadoras</span>
+          <h1>Certificação de Clubes</h1>
+          <p>Consulte a lista provisória de clubes certificados até 31 de dezembro de 2027, os prazos para esclarecimentos, o Manual de Certificação, os benefícios e o histórico de clubes certificados.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#lista2027">Ver lista provisória 2027 ↓</a>
+            <a class="btn btn-secondary" href="#manual">Consultar Manual</a>
+          </div>
+        </div>
+        <aside class="hero-card">
+          <span class="status-badge"><span class="status-dot"></span><span id="processStatus">Lista provisória publicada</span></span>
+          <div class="deadline-number" id="countdown">16 DEZ 2026</div>
+          <div class="deadline-label" id="countdownLabel">prazo final para esclarecimentos</div>
+          <div class="mini-grid">
+            <div class="mini"><span>Esclarecimentos</span><strong>16 DEZ 2026</strong></div>
+            <div class="mini"><span>Lista definitiva</span><strong>18 DEZ 2026</strong></div>
+            <div class="mini"><span>Certificação até</span><strong>31 DEZ 2027</strong></div>
+            <div class="mini"><span>Lista apresentada</span><strong>80 clubes</strong></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+
+    <section class="provisional" id="lista2027" aria-labelledby="provisionalTitle">
+      <div class="container">
+        <div class="section-head">
+          <div class="provisional-title-row">
+            <span class="eyebrow">Publicação em destaque · Certificação até 31.12.2027</span>
+            <span class="provisional-status" id="provisionalStatus">LISTA PROVISÓRIA</span>
+            <h2 id="provisionalTitle">Lista provisória de clubes certificados até 31.12.2027</h2>
+          </div>
+          <p>Consulte os níveis de certificação atribuídos nas vertentes masculina e feminina. Esta lista corresponde ao ficheiro disponibilizado para o novo período de certificação.</p>
+        </div>
+        <div class="provisional-stat-grid" aria-label="Resumo da lista de clubes">
+          <div class="provisional-stat"><strong>80</strong><span>Clubes na lista</span></div>
+          <div class="provisional-stat"><strong>73</strong><span>Com nível masculino</span></div>
+          <div class="provisional-stat"><strong>62</strong><span>Com nível feminino</span></div>
+        </div>
+        <div class="clarification" role="note" aria-live="polite">
+          <div>
+            <div class="clarification-label" id="clarificationLabel">Prazo para esclarecimentos · 16.12.2026</div>
+            <h3 id="clarificationTitle">Tem alguma dúvida sobre a lista provisória?</h3>
+            <p id="clarificationText">Em caso de alguma dúvida, deverá contactar o <strong>Professor Pedro Sequeira</strong> através do email <a href="mailto:pedro.sequeira@fpa.pt">pedro.sequeira@fpa.pt</a> <strong>até ao próximo dia 16.12.2026</strong>.</p>
+            <p class="definitive-line" id="definitiveText">No dia <strong>18.12.2026</strong>, a lista passará a <strong>DEFINITIVA</strong>.</p>
+          </div>
+          <a class="btn btn-primary" href="mailto:pedro.sequeira@fpa.pt?subject=Esclarecimento%20-%20Lista%20provis%C3%B3ria%20de%20clubes%20certificados%202027" id="contactButton">Enviar email ↗</a>
+        </div>
+        <div class="provisional-board">
+          <div class="provisional-board-head">
+            <div>
+              <h3>Relação de clubes e níveis atribuídos</h3>
+              <p class="small-text">Pesquise o clube ou filtre por vertente e nível de certificação.</p>
+            </div>
+            <a class="download-link" href="assets/lista_provisoria_certificacao_2027.xlsx" download>Descarregar lista em Excel ↓</a>
+          </div>
+          <div class="clubs-tools">
+            <input class="input" id="provisionalSearch" type="search" placeholder="Pesquisar clube..." aria-label="Pesquisar clube na lista provisória">
+            <select class="select" id="provisionalGender" aria-label="Filtrar a lista provisória por vertente">
+              <option value="all">Masculino e feminino</option>
+              <option value="male">Masculino</option>
+              <option value="female">Feminino</option>
+            </select>
+            <select class="select" id="provisionalLevel" aria-label="Filtrar a lista provisória por nível">
+              <option value="all">Todos os níveis</option>
+              <option value="Nível 3">Nível 3</option>
+              <option value="Nível 2">Nível 2</option>
+              <option value="Nível 1">Nível 1</option>
+            </select>
+          </div>
+          <div class="table-wrap" role="region" aria-label="Tabela de clubes certificados até 2027" tabindex="0">
+            <table>
+              <thead><tr><th scope="col">Clube</th><th scope="col">Nível masculino</th><th scope="col">Nível feminino</th></tr></thead>
+              <tbody id="provisionalBody"></tbody>
+            </table>
+          </div>
+          <p class="count-info" role="status"><strong id="provisionalCount">80</strong> clubes apresentados de 80. <span>— significa que não foi indicado nível para essa vertente no ficheiro.</span></p>
+        </div>
+        <p class="source-note"><strong>Fonte:</strong> lista de certificação fornecida no ficheiro «Certificacao_Clubes_2026_final.xlsx». Eventuais retificações devem ser refletidas numa atualização do ficheiro publicado.</p>
+      </div>
+    </section>
+
+    <section class="section-soft" id="prazos">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow">Calendário</span><h2>Prazos em destaque</h2></div>
+          <p>Calendário da candidatura 2026/2027. Para o prazo de esclarecimentos da lista provisória 2027, consulte a área em destaque acima.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-card">
+            <div class="kicker">Abertura</div>
+            <div class="date">3 de agosto de 2026</div>
+            <div>Início do novo processo de certificação.</div>
+          </article>
+          <article class="timeline-card important">
+            <div class="kicker">Prazo final</div>
+            <div class="date">12 de outubro de 2026</div>
+            <div>Submissão do questionário e dos respetivos anexos.</div>
+          </article>
+          <article class="timeline-card">
+            <div class="kicker">Resultados</div>
+            <div class="date">2 de novembro de 2026</div>
+            <div>Publicação dos resultados da certificação.</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="beneficios">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow">Época 2026/2027</span><h2>Benefícios da certificação</h2></div>
+          <p>Os benefícios aplicam-se aos clubes certificados e incidem nas inscrições dos escalões de formação até Sub-18. O seguro mantém-se a cargo do clube.</p>
+        </div>
+        <div class="benefit-grid">
+          <article class="benefit level3">
+            <div class="level">Entidade Formadora · Nível 3</div>
+            <div class="percent">100%</div>
+            <h3>Inscrições gratuitas</h3>
+            <p>Em todos os escalões de formação até Sub-18. Apenas é devido o seguro.</p>
+          </article>
+          <article class="benefit">
+            <div class="level">Entidade Formadora · Nível 2</div>
+            <div class="percent">50%</div>
+            <h3>Redução na inscrição</h3>
+            <p>Em todos os escalões de formação até Sub-18. Apenas é devido o seguro.</p>
+          </article>
+          <article class="benefit">
+            <div class="level">Entidade Formadora · Nível 1</div>
+            <div class="percent">25%</div>
+            <h3>Redução na inscrição</h3>
+            <p>Em todos os escalões de formação até Sub-18. Apenas é devido o seguro.</p>
+          </article>
+        </div>
+        <div class="note"><strong>Nota importante:</strong> apenas os clubes que não tenham dívidas com a FAP à data das inscrições para a época 2026/2027 usufruem destes benefícios, nos termos indicados no documento de certificação.</div>
+      </div>
+    </section>
+
+    <section class="section-soft" id="manual">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow">Manual de Certificação</span><h2>Critérios de avaliação</h2></div>
+          <p>Todos os pontos do questionário devem ser preenchidos. Quando o clube não dispõe de informação para um determinado critério, deve explicar a razão e indicar como pretende colmatar essa situação no futuro.</p>
+        </div>
+
+        <div class="score-grid">
+          <div class="section-list">
+            <details class="manual" open>
+              <summary><span class="meta"><span>1. Estrutura organizacional do clube</span><span class="points">20 pontos</span></span><span>＋</span></summary>
+              <div class="content">
+                <p>Avalia a organização interna do clube e, em particular, do departamento de Andebol, os recursos humanos, os princípios orientadores, os recursos logísticos e os meios financeiros disponíveis.</p>
+                <ol>
+                  <li><strong>Organograma:</strong> estrutura do clube com destaque para o departamento de Andebol e respetivos recursos humanos.</li>
+                  <li><strong>Regulamento interno:</strong> missão, visão, valores, normas de conduta, quadro disciplinar e outros aspetos relevantes.</li>
+                  <li><strong>Objetivos do clube para o Andebol:</strong> curto, médio e longo prazo.</li>
+                  <li><strong>Administração, instalações e equipamentos:</strong> pavilhão, ginásio, gabinetes de apoio ao estudo, salas de reunião/formação, alojamento e transportes, próprios ou em parceria.</li>
+                  <li><strong>Orçamento:</strong> valor previsto/alocado ao Andebol na época 2024/2025, apresentado de forma sumária.</li>
+                </ol>
+              </div>
+            </details>
+
+            <details class="manual">
+              <summary><span class="meta"><span>2. Formação Desportiva</span><span class="points">45 pontos</span></span><span>＋</span></summary>
+              <div class="content">
+                <p>Analisa o modelo de formação, a coordenação, os recursos humanos, os objetivos pedagógicos e desportivos e o acompanhamento técnico, médico, escolar e social dos atletas.</p>
+                <ol>
+                  <li><strong>Coordenação Desportiva:</strong> modelo adotado e identificação dos responsáveis pelo processo de formação.</li>
+                  <li><strong>Recursos Humanos:</strong> treinadores, adjuntos, treinadores de guarda-redes, analistas, fisiologistas e restantes técnicos, com grau de formação e vínculo; dirigentes, staff administrativo, técnico de equipamentos e profissionais de saúde e apoio.</li>
+                  <li><strong>Finalidades, metas e objetivos da formação:</strong> por escalão; planeamento e reuniões; percursos recreativo, formativo e competitivo/de rendimento; transição para o escalão sénior.</li>
+                  <li><strong>Modelo desportivo e acompanhamento:</strong>
+                    <ul>
+                      <li>Dossier de treino comum ou individual.</li>
+                      <li>Métodos e critérios de recrutamento.</li>
+                      <li>Número de atletas por equipa/escalão na época atual.</li>
+                      <li>Acompanhamento médico e organização do Departamento Médico.</li>
+                      <li>Presença de profissionais de saúde, espaço próprio e acompanhamento nutricional.</li>
+                    </ul>
+                  </li>
+                  <li><strong>Acompanhamento Escolar e Social:</strong> integração de atletas estrangeiros ou refugiados, protocolos com escolas, apoio a atletas deslocados e medidas de Carreira Dual.</li>
+                </ol>
+              </div>
+            </details>
+
+            <details class="manual">
+              <summary><span class="meta"><span>3. Proteção de Crianças e Jovens, Valores e Ética</span><span class="points">10 pontos</span></span><span>＋</span></summary>
+              <div class="content">
+                <ol>
+                  <li><strong>Políticas de proteção:</strong> existência de políticas formais e identificação do responsável interno pela aplicação e monitorização.</li>
+                  <li><strong>Medidas preventivas:</strong> segurança física, emocional e social; formação de treinadores, códigos de conduta, canais de denúncia e documentos formais de suporte.</li>
+                  <li><strong>Valores e Ética:</strong> respeito, fair play, cooperação, responsabilidade e inclusão; prevenção da manipulação de resultados, dopagem, corrupção ou favorecimento indevido; ações de formação sobre ética, cidadania, violência, igualdade de género e inclusão.</li>
+                </ol>
+              </div>
+            </details>
+
+            <details class="manual">
+              <summary><span class="meta"><span>4. Seniores e Seleções Regionais/Nacionais</span><span class="points">10 pontos</span></span><span>＋</span></summary>
+              <div class="content">
+                <ol>
+                  <li>Número de atletas formados no clube que integraram a equipa sénior em pelo menos uma das últimas três épocas.</li>
+                  <li>Número de atletas convocados para Seleções Regionais na época atual.</li>
+                  <li>Número de atletas que representaram ou foram convocados para Seleções Nacionais na época atual.</li>
+                </ol>
+              </div>
+            </details>
+
+            <details class="manual">
+              <summary><span class="meta"><span>5. Arbitragem</span><span class="points">5 pontos</span></span><span>＋</span></summary>
+              <div class="content">
+                <ol>
+                  <li>Participação de membros do clube em cursos de arbitragem e cursos CROM durante a época atual.</li>
+                  <li>Elementos do clube que exerceram funções de árbitro em competições oficiais ou eventos organizados ao longo da época.</li>
+                </ol>
+              </div>
+            </details>
+
+            <details class="manual">
+              <summary><span class="meta"><span>6. Envolvimento com a comunidade</span><span class="points">10 pontos</span></span><span>＋</span></summary>
+              <div class="content">
+                <ol>
+                  <li><strong>Parcerias e desenvolvimento local:</strong> autarquias, associações locais, empresas, instituições de ensino e projetos sociais ou educativos.</li>
+                  <li><strong>Responsabilidade Social:</strong> inclusão social, campanhas solidárias, parcerias com IPSS e projetos de inclusão desportiva.</li>
+                  <li><strong>Sustentabilidade Ambiental:</strong> gestão eficiente de recursos, separação de resíduos e medidas para reduzir o impacto ambiental em eventos.</li>
+                </ol>
+              </div>
+            </details>
+          </div>
+
+          <aside class="classification">
+            <span class="eyebrow" style="color:#9fdab9">Classificação final</span>
+            <h3>Níveis de Entidade Formadora</h3>
+            <div class="class-row"><span>Nível 1</span><strong>50–67 pts</strong></div>
+            <div class="class-row"><span>Nível 2</span><strong>68–87 pts</strong></div>
+            <div class="class-row"><span>Nível 3</span><strong>88–100 pts</strong></div>
+            <p class="small-note">É obrigatório atingir, em cada secção, pelo menos 50% dos respetivos pontos. A avaliação é qualitativa e considera o contexto de cada clube, incluindo a dimensão populacional, a região e a oferta de modalidades existente.</p>
+            <a class="btn btn-primary" style="width:100%;margin-top:10px;background:#fff;color:#12251a" href="https://forms.gle/a32SYQ471EW2Ng9B8" target="_blank" rel="noopener">Abrir questionário ↗</a>
+          </aside>
+        </div>
+
+        <div class="factor-grid">
+          <article class="factor good">
+            <h3>Fatores de majoração</h3>
+            <ul>
+              <li>Manutenção ou aumento do número de praticantes até Sub-18 face à época anterior.</li>
+              <li>Manutenção de 90% dos praticantes registados na época anterior até Sub-18.</li>
+              <li>Percentagem de captação de novos praticantes que nunca tenham praticado a modalidade.</li>
+              <li>Recuperação de praticantes que não estavam inscritos na FAP há pelo menos uma época desportiva.</li>
+              <li>Treinadores-adjuntos em todos os escalões até Sub-18.</li>
+              <li>Existência de Coordenador-Técnico.</li>
+            </ul>
+          </article>
+          <article class="factor bad">
+            <h3>Fatores de penalização</h3>
+            <ul>
+              <li>Mais de dois praticantes até Sub-16 provenientes de outros clubes, salvo as exceções previstas no documento.</li>
+              <li>Ter prescindido de treinador na época 2025/2026 por motivos não imputáveis ao treinador.</li>
+              <li>Pedido à FAP de utilização excecional de treinadores sem o Grau correspondente à prova.</li>
+              <li>Comportamentos inadequados de treinadores em treinos ou competições oficialmente registados/reportados.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="clubes">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow">Histórico até 31.12.2026</span><h2>Clubes certificados até 31.12.2026</h2></div>
+          <p>Lista do período anterior, conservada para consulta e comparação. A lista em destaque acima refere-se à certificação até 31.12.2027.</p>
+        </div>
+        <span class="historical-label">Lista anterior · 2026</span>
+        <div class="stats">
+          <span class="stat-chip"><strong id="visibleCount">71</strong> clubes apresentados</span>
+          <span class="stat-chip">Masculino N3: 27</span>
+          <span class="stat-chip">Feminino N3: 15</span>
+        </div>
+        <div class="clubs-tools">
+          <input class="input" id="clubSearch" type="search" placeholder="Pesquisar clube…" aria-label="Pesquisar clube">
+          <select class="select" id="genderFilter" aria-label="Filtrar por género">
+            <option value="all">Masculino e Feminino</option>
+            <option value="male">Masculino</option>
+            <option value="female">Feminino</option>
+          </select>
+          <select class="select" id="levelFilter" aria-label="Filtrar por nível">
+            <option value="all">Todos os níveis</option>
+            <option value="Nível 3">Nível 3</option>
+            <option value="Nível 2">Nível 2</option>
+            <option value="Nível 1">Nível 1</option>
+            <option value="">Sem certificação indicada</option>
+          </select>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Nome do Clube</th><th>Masculino</th><th>Feminino</th></tr></thead>
+            <tbody id="clubsBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-soft" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow">Perguntas frequentes</span><h2>FAQ sobre a certificação</h2></div>
+          <p>Respostas rápidas construídas a partir do Manual de Certificação para a época 2026/2027.</p>
+        </div>
+        <div class="faq-grid">
+          <details class="faq"><summary>Onde é submetido o processo de certificação?</summary><p>O documento indica um questionário online da FAP. O botão “Submeter candidatura” deste site abre diretamente esse formulário.</p></details>
+          <details class="faq"><summary>É obrigatório responder a todos os pontos?</summary><p>Sim. Todos os pontos devem ser preenchidos. Se o clube não tiver informação para um critério, deve explicar a razão e indicar como pretende colmatar essa situação futuramente.</p></details>
+          <details class="faq"><summary>Qual é a pontuação máxima?</summary><p>A avaliação soma 100 pontos: Estrutura Organizacional (20), Formação Desportiva (45), Proteção/Valores/Ética (10), Seniores e Seleções (10), Arbitragem (5) e Envolvimento com a Comunidade (10).</p></details>
+          <details class="faq"><summary>Como são definidos os níveis 1, 2 e 3?</summary><p>Nível 1 corresponde a 50–67 pontos, Nível 2 a 68–87 pontos e Nível 3 a 88–100 pontos.</p></details>
+          <details class="faq"><summary>Basta atingir a pontuação total mínima?</summary><p>Não. O manual determina que cada secção tem de atingir, no mínimo, 50% dos pontos disponíveis nessa secção.</p></details>
+          <details class="faq"><summary>A avaliação é apenas quantitativa?</summary><p>Não. O documento refere que a avaliação é qualitativa e considera o contexto do clube, incluindo população, região e oferta de modalidades na cidade/região.</p></details>
+          <details class="faq"><summary>Qual é o prazo final para candidatura?</summary><p>12 de outubro de 2026 é a data limite para a submissão do questionário e dos respetivos anexos.</p></details>
+          <details class="faq"><summary>Onde consulto a lista provisória de clubes certificados até 31.12.2027?</summary><p>A lista está disponível na secção «Lista 2027», com pesquisa por clube e filtros por vertente masculina/feminina e níveis de certificação. Pode também descarregar o ficheiro Excel.</p></details>
+          <details class="faq"><summary>Até quando posso pedir esclarecimentos sobre a lista provisória?</summary><p>Até <strong>16 de dezembro de 2026</strong>, contactando o Professor Pedro Sequeira através de <a href="mailto:pedro.sequeira@fpa.pt">pedro.sequeira@fpa.pt</a>.</p></details>
+          <details class="faq"><summary>Quando é que a lista provisória passa a definitiva?</summary><p>Em <strong>18 de dezembro de 2026</strong>, conforme o calendário indicado para a certificação até 31.12.2027.</p></details>
+          <details class="faq"><summary>Quando são publicados os resultados?</summary><p>A publicação dos resultados está prevista para 2 de novembro de 2026.</p></details>
+          <details class="faq"><summary>Quais são os benefícios financeiros?</summary><p>Nível 3: inscrições gratuitas; Nível 2: redução de 50%; Nível 1: redução de 25%, sempre nos escalões de formação até Sub-18 e mantendo-se o pagamento do seguro.</p></details>
+          <details class="faq"><summary>Há alguma condição para usufruir dos benefícios?</summary><p>Sim. O clube não pode ter dívidas com a FAP à data das inscrições para a época 2026/2027, conforme a nota constante do documento.</p></details>
+          <details class="faq"><summary>O que são fatores de majoração?</summary><p>São fatores que podem contribuir para atingir os níveis 2 e 3, como retenção e crescimento de praticantes, captação e recuperação de atletas, existência de adjuntos em todos os escalões até Sub-18 e Coordenador-Técnico.</p></details>
+          <details class="faq"><summary>O que pode impedir um clube de atingir os níveis 2 e 3?</summary><p>O documento identifica fatores de penalização ligados à entrada de praticantes vindos de outros clubes acima do limite previsto, dispensa de treinadores em determinadas condições, pedidos de exceção de grau de treinador e comportamentos inadequados oficialmente reportados.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div>
+        <img src="assets/fap-logo.png" alt="Federação de Andebol de Portugal">
+        <p class="footer-copy">Website informativo construído a partir do Manual de Certificação 2026/2027 e da lista de clubes certificados até 31.12.2027 fornecida para publicação. Consulte o portal oficial da Federação de Andebol de Portugal para informação institucional.</p>
+      </div>
+      <div><a href="https://portal.fpa.pt/" target="_blank" rel="noopener">Portal oficial FAP ↗</a></div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Voltar ao topo">↑</button>
+
+  <script>
+    // Lista do período de certificação até 31 de dezembro de 2027 (ficheiro fornecido).
+    const provisionalClubs = [{"name":"Académico Basket Clube de Nelas","male":"Nível 1","female":"Nível 1"},{"name":"Académico Futebol Clube","male":"Nível 3","female":"Nível 3"},{"name":"Alavarium - Andebol Clube de Aveiro","male":"Nível 3","female":"Nível 3"},{"name":"Almada Atlético Clube","male":"Nível 2","female":""},{"name":"Andebol Clube \"Os Lusitanos\"","male":"Nível 2","female":"Nível 2"},{"name":"Andebol Clube Costa Doiro","male":"Nível 2","female":""},{"name":"Andebol Clube de Fafe","male":"Nível 3","female":"Nível 3"},{"name":"Andebol Clube de Lamego","male":"Nível 3","female":"Nível 2"},{"name":"Andebol Clube do Crato","male":"Nível 1","female":"Nível 1"},{"name":"Andebol Clube Olhão","male":"Nível 2","female":"Nível 2"},{"name":"Andebol Clube Oliveira de Frades","male":"Nível 2","female":"Nível 2"},{"name":"Andebol da Casa da Cultura de Loulé","male":"Nível 2","female":"Nível 2"},{"name":"ARCA - Associação Recreativa e Cultural de Alpendorada","male":"","female":"Nível 3"},{"name":"Associação Académica de Coimbra — Secção de Andebol (AAC Andebol/ SA-AAC)","male":"Nível 2","female":""},{"name":"Associação Académica de São Mamede","male":"Nível 3","female":"Nível 3"},{"name":"Associação Artística de Avanca","male":"Nível 3","female":""},{"name":"Associação Atlética de Águas Santas","male":"Nível 3","female":""},{"name":"Associação Cultural de Vermoim","male":"Nível 2","female":"Nível 2"},{"name":"Associação Cultural e Recreativa Zona Azul","male":"Nível 1","female":"Nível 1"},{"name":"Associação Desportiva Academia Andebol São Pedro do Sul","male":"Nível 2","female":"Nível 3"},{"name":"Associação Desportiva de Godim","male":"Nível 2","female":""},{"name":"Associação Desportiva e Cultural de Benavente","male":"Nível 1","female":""},{"name":"Associação Desportiva Escola de Formação de Espinho - Os Tigres","male":"Nível 1","female":"Nível 1"},{"name":"Associação Juvenil Gaia Inclui (-TE)","male":"","female":"Nível 2"},{"name":"Associação Solidariedade Social Assomada","male":"","female":"Nível 2"},{"name":"BECA - Bastinhos Escola Clube de Andebol de Celorico","male":"Nível 3","female":"Nível 3"},{"name":"Cautchú-APDD","male":"Nível 3","female":"Nível 3"},{"name":"CCCANDEBOL - Clube de Campismo do Concelho de Almada","male":"Nível 2","female":"Nível 2"},{"name":"CCR Fermentões - Casa do Povo de Fermentões","male":"Nível 3","female":"Nível 3"},{"name":"Centro Cultura Popular de Serpa","male":"Nível 2","female":"Nível 2"},{"name":"Centro Cultural e Recreativo Alto do Moinho","male":"Nível 3","female":""},{"name":"Centro Desportivo de S. Bernardo","male":"Nível 3","female":"Nível 2"},{"name":"Centro Solidariedade Social Pinhal de Frades","male":"Nível 2","female":"Nível 1"},{"name":"Cister Sport de Alcobaça","male":"Nível 3","female":"Nível 3"},{"name":"Clube Académico de Penafirme","male":"Nível 1","female":"Nível 1"},{"name":"Clube Andebol Baltar - Clube Recreativo, Desportivo e Cultural","male":"Nível 2","female":"Nível 2"},{"name":"Clube Andebol de São Félix da Marinha","male":"Nível 1","female":"Nível 1"},{"name":"Clube de Andebol de Leça","male":"Nível 2","female":"Nível 2"},{"name":"Clube de Futebol Boavista","male":"Nível 2","female":""},{"name":"Clube de Futebol de Sassoeiros","male":"Nível 2","female":"Nível 2"},{"name":"Clube de Futebol Estrela da Amadora","male":"Nível 1","female":"Nível 1"},{"name":"Clube de Futebol Os Belenenses","male":"Nível 3","female":""},{"name":"Clube de Vela de Tavira","male":"Nível 3","female":"Nível 3"},{"name":"Clube Desportivo da Escola Secundária Gil Eanes","male":"","female":"Nível 3"},{"name":"Clube Desportivo de Mafra","male":"Nível 2","female":"Nível 2"},{"name":"Clube Desportivo de Tondela","male":"Nível 2","female":"Nível 2"},{"name":"Clube Desportivo e Recreativo Juventude de Anreade","male":"Nível 2","female":"Nível 2"},{"name":"Clube Desportivo Escolar Camões","male":"Nível 1","female":""},{"name":"Clube Desportivo Rio Tinto","male":"Nível 1","female":"Nível 1"},{"name":"Clube Desportivo Xico Andebol","male":"Nível 3","female":"Nível 3"},{"name":"Clube Jovem Almeida Garrett","male":"","female":"Nível 3"},{"name":"Clube Naval Setubalense","male":"Nível 3","female":"Nível 3"},{"name":"Escola de Andebol de Moimenta da Beira","male":"Nível 3","female":"Nível 2"},{"name":"Esfera Andebol Masters Clube","male":"Nível 3","female":""},{"name":"Estarreja Andebol Clube","male":"Nível 2","female":"Nível 2"},{"name":"Estrela e Vigorosa Sport","male":"","female":"Nível 2"},{"name":"Futebol Clube de Gaia","male":"Nível 1","female":""},{"name":"Ginásio Andebol de Portalegre","male":"Nível 1","female":"Nível 1"},{"name":"Ginásio Clube de Santo Tirso","male":"Nível 3","female":""},{"name":"Ginásio Clube Tarouca","male":"Nível 2","female":"Nível 2"},{"name":"GM 1º Dezembro Queijas","male":"Nível 3","female":"Nível 2"},{"name":"Grupo Desportivo Bairro Latino","male":"Nível 2","female":"Nível 2"},{"name":"Grupo Desportivo e Cultural de Azurara","male":"Nível 2","female":""},{"name":"Grupo Experimental de Ponte de Sor","male":"Nível 1","female":"Nível 1"},{"name":"Independente Futebol Clube Torrense","male":"Nível 2","female":"Nível 2"},{"name":"Juventude Desportiva de Lis","male":"Nível 3","female":"Nível 3"},{"name":"Lagoa Académico Clube","male":"Nível 2","female":"Nível 2"},{"name":"MAIASTARS - Clube de Desporto, Cultura, Ambiente e Solidariedade Social","male":"","female":"Nível 3"},{"name":"Núcleo de Andebol de Samora Correia","male":"Nível 3","female":"Nível 3"},{"name":"Padroense FC","male":"Nível 2","female":"Nível 2"},{"name":"Póvoa Andebol Clube","male":"Nível 3","female":""},{"name":"Promov Rebordosa Andebol","male":"Nível 3","female":"Nível 3"},{"name":"Sociedade de Instrução e Recreio 1.º de Maio","male":"Nível 2","female":"Nível 2"},{"name":"Sport Lisboa e Benfica","male":"Nível 2","female":"Nível 2"},{"name":"Sporting Club da Horta","male":"Nível 2","female":"Nível 2"},{"name":"Sporting Clube de Espinho","male":"Nível 3","female":"Nível 3"},{"name":"Sporting Clube de Portugal","male":"Nível 3","female":""},{"name":"União Académica de Avintes","male":"Nível 1","female":"Nível 1"},{"name":"União Desportiva da Serra","male":"Nível 2","female":"Nível 2"},{"name":"Vitória Futebol Clube","male":"Nível 1","female":""}];
+    const provisionalSearch = document.getElementById('provisionalSearch');
+    const provisionalGender = document.getElementById('provisionalGender');
+    const provisionalLevel = document.getElementById('provisionalLevel');
+    const provisionalBody = document.getElementById('provisionalBody');
+    const provisionalCount = document.getElementById('provisionalCount');
+    function escapeHTML(s) { return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+    function levelBadge(level) {
+      if (!level) return '<span class="badge none" aria-label="Sem nível indicado">—</span>';
+      const levelClass = level === 'Nível 3' ? 'n3' : level === 'Nível 2' ? 'n2' : 'n1';
+      return '<span class="badge '+levelClass+'">'+escapeHTML(level)+'</span>';
+    }
+    function renderProvisional() {
+      const term = provisionalSearch.value.trim().toLocaleLowerCase('pt-PT');
+      const gender = provisionalGender.value;
+      const level = provisionalLevel.value;
+      const filtered = provisionalClubs.filter(c => {
+        if (!c.name.toLocaleLowerCase('pt-PT').includes(term)) return false;
+        if (gender === 'male') return Boolean(c.male) && (level === 'all' || c.male === level);
+        if (gender === 'female') return Boolean(c.female) && (level === 'all' || c.female === level);
+        return level === 'all' || c.male === level || c.female === level;
+      });
+      provisionalBody.innerHTML = filtered.length
+        ? filtered.map(c => '<tr><td><strong>'+escapeHTML(c.name)+'</strong></td><td>'+levelBadge(c.male)+'</td><td>'+levelBadge(c.female)+'</td></tr>').join('')
+        : '<tr><td colspan="3">Nenhum clube corresponde à pesquisa e aos filtros selecionados.</td></tr>';
+      provisionalCount.textContent = filtered.length;
+    }
+    [provisionalSearch,provisionalGender,provisionalLevel].forEach(el => el.addEventListener('input',renderProvisional));
+    renderProvisional();
+
+    function update2027Status() {
+      const now = new Date();
+      const closing = new Date('2026-12-16T23:59:59');
+      const definitive = new Date('2026-12-18T00:00:00');
+      const status = document.getElementById('provisionalStatus');
+      const title = document.getElementById('provisionalTitle');
+      const process = document.getElementById('processStatus');
+      const date = document.getElementById('countdown');
+      const dateLabel = document.getElementById('countdownLabel');
+      const infoLabel = document.getElementById('clarificationLabel');
+      const infoTitle = document.getElementById('clarificationTitle');
+      const infoText = document.getElementById('clarificationText');
+      const definitiveText = document.getElementById('definitiveText');
+      const contactButton = document.getElementById('contactButton');
+      if (now >= definitive) {
+        status.textContent = 'LISTA DEFINITIVA';
+        status.classList.add('final');
+        title.textContent = 'Lista definitiva de clubes certificados até 31.12.2027';
+        process.textContent = 'Lista definitiva — 2027';
+        date.textContent = '18 DEZ 2026';
+        dateLabel.textContent = 'data de passagem a definitiva';
+        infoLabel.textContent = 'Lista definitiva · 18.12.2026';
+        infoTitle.textContent = 'Lista definitiva de clubes certificados';
+        infoText.innerHTML = 'O prazo para esclarecimentos terminou a <strong>16.12.2026</strong>. Para outras questões, contacte o <strong>Professor Pedro Sequeira</strong> através de <a href="mailto:pedro.sequeira@fpa.pt">pedro.sequeira@fpa.pt</a>.';
+        definitiveText.innerHTML = 'A lista passou a <strong>DEFINITIVA</strong> em <strong>18.12.2026</strong>, conforme indicado no calendário.';
+        contactButton.textContent = 'Contactar por email ↗';
+      } else if (now > closing) {
+        process.textContent = 'Esclarecimentos encerrados';
+        date.textContent = '18 DEZ 2026';
+        dateLabel.textContent = 'publicação da lista definitiva';
+        infoLabel.textContent = 'Esclarecimentos encerrados · 16.12.2026';
+        infoTitle.textContent = 'Prazo para dúvidas terminado';
+        infoText.innerHTML = 'O prazo de esclarecimentos com o <strong>Professor Pedro Sequeira</strong> (<a href="mailto:pedro.sequeira@fpa.pt">pedro.sequeira@fpa.pt</a>) terminou em <strong>16.12.2026</strong>.';
+        definitiveText.innerHTML = 'A lista passará a <strong>DEFINITIVA</strong> no dia <strong>18.12.2026</strong>.';
+        contactButton.textContent = 'Contactar por email ↗';
+      } else {
+        process.textContent = 'Lista provisória — esclarecimentos abertos';
+      }
+    }
+    update2027Status();
+
+    const clubs = [{"name": "Académico Futebol Clube", "male": "Nível 3", "female": "Nível 3"}, {"name": "Associação Cultural de Vermoim", "male": "Nível 3", "female": "Nível 3"}, {"name": "Associação Cultural e Recreativa Zona Azul", "male": "Nível 2", "female": "Nível 1"}, {"name": "Alavarium - Andebol Clube de Aveiro", "male": "Nível 3", "female": "Nível 3"}, {"name": "Almada Atlético Clube", "male": "Nível 2", "female": ""}, {"name": "Andebol da Casa da Cultura de Loulé", "male": "Nível 2", "female": "Nível 2"}, {"name": "Andebol Clube Costa Doiro", "male": "Nível 3", "female": ""}, {"name": "Andebol Clube de Lamego", "male": "Nível 3", "female": "Nível 2"}, {"name": "Andebol Clube Olhão", "male": "Nível 2", "female": "Nível 1"}, {"name": "Andebol Clube do Crato", "male": "Nível 1", "female": "Nível 1"}, {"name": "Andebol Clube Oliveira de Frades", "male": "Nível 3", "female": "Nível 3"}, {"name": "ARCA - Associação Recreativa e Cultural de Alpendorada", "male": "", "female": "Nível 2"}, {"name": "Associação Académica de São Mamede", "male": "Nível 3", "female": "Nível 2"}, {"name": "Associação Artística de Avanca", "male": "Nível 3", "female": ""}, {"name": "Associação Atlética de Águas Santas", "male": "Nível 3", "female": ""}, {"name": "Associação Cultural e Desportiva de São Miguel do Mato", "male": "Nível 1", "female": ""}, {"name": "Associação Desportiva de Alter", "male": "Nível 1", "female": "Nível 1"}, {"name": "Associação Desportiva Academia Andebol São Pedro do Sul", "male": "", "female": "Nível 3"}, {"name": "Associação Desportiva de Godim", "male": "Nível 1", "female": ""}, {"name": "Associação Desportiva Escola de Formação de Espinho - Os Tigres", "male": "Nível 1", "female": "Nível 1"}, {"name": "Associação Desportiva e Cultural de Benavente", "male": "Nível 1", "female": ""}, {"name": "Associação Desportiva Sanjoanense", "male": "Nível 1", "female": "Nível 1"}, {"name": "Associação Juvenil Gaia Inclui (-TE)", "male": "", "female": "Nível 1"}, {"name": "Atlético Clube do Cacém", "male": "Nível 2", "female": "Nível 2"}, {"name": "BECA - Bastinhos Escola Clube de Andebol de Celorico", "male": "Nível 3", "female": "Nível 3"}, {"name": "Boa Hora Futebol Clube", "male": "Nível 1", "female": "Nível 1"}, {"name": "Casa do Benfica em Viseu/EB Dr. Azeredo Perdigão", "male": "Nível 1", "female": "Nível 1"}, {"name": "Casa do Povo de Valongo do Vouga", "male": "", "female": "Nível 3"}, {"name": "Cautchú-APDD", "male": "Nível 3", "female": "Nível 3"}, {"name": "CCR Fermentões - Casa do Povo de Fermentões", "male": "Nível 3", "female": "Nível 2"}, {"name": "Centro Cultura Popular de Serpa", "male": "Nível 1", "female": "Nível 1"}, {"name": "Centro Cultural e Recreativo Alto do Moinho", "male": "Nível 3", "female": ""}, {"name": "Centro Desportivo de S. Bernardo", "male": "Nível 3", "female": "Nível 2"}, {"name": "Centro Desportivo e Cultural de Santana", "male": "Nível 2", "female": ""}, {"name": "Centro Desportivo Cultural Sao Paio Oleiros", "male": "Nível 3", "female": ""}, {"name": "Centro Solidariedade Social Pinhal de Frades", "male": "Nível 2", "female": "Nível 1"}, {"name": "Cister Sport de Alcobaça", "male": "Nível 3", "female": "Nível 3"}, {"name": "Clube de Andebol de Leça", "male": "Nível 2", "female": "Nível 2"}, {"name": "Clube Andebol de São Félix da Marinha", "male": "Nível 1", "female": "Nível 1"}, {"name": "Clube de Futebol Boavista", "male": "Nível 2", "female": ""}, {"name": "Clube de Futebol Estrela da Amadora", "male": "Nível 2", "female": "Nível 1"}, {"name": "Clube de Futebol Os Belenenses", "male": "Nível 3", "female": ""}, {"name": "Clube Desportivo e Recreativo Juventude de Anreade", "male": "Nível 2", "female": "Nível 2"}, {"name": "Clube Desportivo Feirense", "male": "Nível 3", "female": "Nível 3"}, {"name": "Clube Jovem Almeida Garrett", "male": "", "female": "Nível 3"}, {"name": "Clube de Vela de Tavira", "male": "Nível 2", "female": "Nível 2"}, {"name": "Clube Desportivo de Mafra", "male": "Nível 2", "female": "Nível 2"}, {"name": "Clube Desportivo Escolar Camões", "male": "Nível 1", "female": ""}, {"name": "Clube Desportivo Rio Tinto", "male": "Nível 1", "female": "Nível 1"}, {"name": "Clube Desportivo Xico Andebol", "male": "Nível 3", "female": "Nível 3"}, {"name": "Clube Naval Setubalense", "male": "Nível 3", "female": "Nível 2"}, {"name": "Clube Oriental de Lisboa", "male": "Nível 2", "female": ""}, {"name": "Clube Recreativo do Bairro Janeiro", "male": "Nível 2", "female": "Nível 1"}, {"name": "Escola de Andebol de Moimenta da Beira", "male": "Nível 3", "female": "Nível 2"}, {"name": "Esfera Andebol Masters Clube", "male": "Nível 2", "female": ""}, {"name": "Futebol Clube de Gaia", "male": "Nível 1", "female": ""}, {"name": "Ginásio Andebol de Portalegre", "male": "Nível 1", "female": "Nível 1"}, {"name": "Ginásio Clube de Santo Tirso", "male": "Nível 3", "female": ""}, {"name": "Ginásio Clube Tarouca", "male": "Nível 2", "female": "Nível 2"}, {"name": "GM 1º Dezembro Queijas", "male": "Nível 3", "female": "Nível 2"}, {"name": "Grupo Desportivo Arenense", "male": "Nível 1", "female": "Nível 1"}, {"name": "Grupo Desportivo e Cultural de Azurara", "male": "Nível 1", "female": ""}, {"name": "Grupo Desportivo Bairro Latino", "male": "Nível 2", "female": "Nível 2"}, {"name": "Grupo Experimental de Ponte de Sor", "male": "Nível 1", "female": "Nível 1"}, {"name": "Juventude Desportiva de Lis", "male": "Nível 3", "female": "Nível 3"}, {"name": "Núcleo Desporto Amador de Pombal", "male": "Nível 2", "female": "Nível 2"}, {"name": "Póvoa Andebol Clube", "male": "Nível 3", "female": ""}, {"name": "Promov Rebordosa Andebol", "male": "Nível 3", "female": "Nível 3"}, {"name": "Sporting Clube de Espinho", "male": "Nível 3", "female": "Nível 3"}, {"name": "Sporting Clube de Portugal", "male": "Nível 2", "female": "Nível 1"}, {"name": "União Académica de Avintes", "male": "Nível 1", "female": "Nível 1"}];
+
+    const body = document.getElementById('clubsBody');
+    const search = document.getElementById('clubSearch');
+    const gender = document.getElementById('genderFilter');
+    const level = document.getElementById('levelFilter');
+    const visibleCount = document.getElementById('visibleCount');
+
+    function badge(value) {
+      if (!value) return '<span class="badge none">—</span>';
+      const cls = value.includes('3') ? 'n3' : value.includes('2') ? 'n2' : 'n1';
+      return `<span class="badge ${cls}">${value}</span>`;
+    }
+
+    function renderClubs() {
+      const q = search.value.trim().toLocaleLowerCase('pt-PT');
+      const g = gender.value;
+      const l = level.value;
+      const filtered = clubs.filter(c => {
+        const textMatch = c.name.toLocaleLowerCase('pt-PT').includes(q);
+        let levelMatch = true;
+        if (l !== 'all') {
+          if (g === 'male') levelMatch = c.male === l;
+          else if (g === 'female') levelMatch = c.female === l;
+          else levelMatch = c.male === l || c.female === l;
+        }
+        return textMatch && levelMatch;
+      });
+      body.innerHTML = filtered.map(c => `<tr><td><strong>${c.name}</strong></td><td>${badge(c.male)}</td><td>${badge(c.female)}</td></tr>`).join('');
+      visibleCount.textContent = filtered.length;
+    }
+    [search, gender, level].forEach(el => el.addEventListener('input', renderClubs));
+    renderClubs();
+
+
+    document.querySelectorAll('details.manual').forEach(d => {
+      d.addEventListener('toggle', () => {
+        const sign=d.querySelector('summary > span:last-child');
+        if(sign) sign.textContent=d.open?'−':'＋';
+      });
+    });
+
+    const menuBtn=document.getElementById('menuBtn');
+    const navlinks=document.getElementById('navlinks');
+    menuBtn.addEventListener('click',()=>{
+      navlinks.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded',navlinks.classList.contains('open'));
+    });
+    navlinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navlinks.classList.remove('open')));
+
+    const topBtn=document.getElementById('toTop');
+    window.addEventListener('scroll',()=>topBtn.classList.toggle('show',window.scrollY>700));
+    topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+  </script>
+</body>
+</html>
