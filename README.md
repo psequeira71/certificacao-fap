@@ -2,8 +2,8 @@
 
 Website estático e responsivo, com as seguintes áreas:
 
-- **Lista até 31.12.2027**: 80 clubes do ficheiro Excel enviado, com pesquisa e filtros por vertente e nível; publicada inicialmente como provisória.
-- **Calendário especial de 2027**: esclarecimentos até **16.12.2026** (Professor Pedro Sequeira, pedro.sequeira@fpa.pt); em **18.12.2026** a apresentação do estado da lista muda automaticamente para **DEFINITIVA** conforme solicitado. A alteração automática de designação **não altera os dados** e eventuais retificações à lista exigem atualizar o ficheiro/dados do website.
+- **Lista até 31.12.2027**: 81 clubes do ficheiro Excel enviado, com pesquisa e filtros por vertente e nível; publicada como definitiva a 18.12.2026.
+- **Calendário especial de 2027**: esclarecimentos até **16.12.2026** (Professor Pedro Sequeira, pedro.sequeira@fpa.pt); em **18.12.2026** a lista foi publicada como **DEFINITIVA**, com as cinco retificações indicadas. Eventuais alterações futuras exigem atualizar os dados e o ficheiro Excel.
 - Manual de Certificação da época 2026/2027, prazos de candidatura, benefícios, fatores de majoração/penalização, classificação e FAQ.
 - Lista histórica de 71 clubes certificados até 31.12.2026, preservada em separado.
 
@@ -14,7 +14,7 @@ Abra `index.html` no navegador ou publique toda a pasta num alojamento estático
 ## Ficheiros
 
 - `assets/fap-logo.png`: logótipo fornecido pelo utilizador.
-- `assets/lista_provisoria_certificacao_2027.xlsx`: ficheiro Excel original com os 80 clubes.
+- `assets/lista_provisoria_certificacao_2027.xlsx`: ficheiro Excel atualizado com os 81 clubes.
 - `index.html`: interface, CSS, dados e funcionalidades em JavaScript.
 
 ## Atualizar clubes
